@@ -19,7 +19,7 @@
     "@kinde-oss/kinde-typescript-sdk": "^2.6.2",
     "drizzle-orm": "^0.29.4",
     "drizzle-zod": "^0.5.1",
-    "hono": "^3.12.9",
+    "hono": "^4.12.12",
     "pg": "^8.11.3",
     "postgres": "^3.4.3",
     "zod": "^3.22.4"
